@@ -1,13 +1,13 @@
 :root {
-    --bordô: #7A2621;         
-    --bordô-light: #5E1B17;   
-    --rosa: #eac8d6;          
-    --rosa-light: #f5e4ed;    
-    --creme: #f8f0e0;         
-    --creme-light: #FDFBF7;   
-    --dark: #382d29;          
-    --gray: #615551;          
-    --white: #FFFFFF;         
+    --bordô: #7A2621;
+    --bordô-light: #5E1B17;
+    --rosa: #eac8d6;
+    --rosa-light: #f5e4ed;
+    --creme: #f8f0e0;
+    --creme-light: #FDFBF7;
+    --dark: #382d29;
+    --gray: #615551;
+    --white: #FFFFFF;
 }
 
 *, *::before, *::after {
@@ -129,21 +129,26 @@ h1, h2, h3, .brand-badge, .brand-small {
 
 .photo-impact-container {
     position: relative;
-    width: 100%;
-    height: 520px;
-    border-radius: 80px;
+    width: 340px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
     overflow: hidden;
-    background-color: #2E2522;
-    box-shadow: 0 25px 60px rgba(56, 45, 41, 0.18);
-    margin-bottom: 35px;
-    border: 1px solid rgba(255, 255, 255, 0.4);
+    background-color: var(--rosa-light);
+    box-shadow: 0 20px 45px rgba(56, 45, 41, 0.14);
+    margin: 20px auto 30px;
+    border: 2px solid rgba(122, 38, 33, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .reveal-photo {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
+    border-radius: 50%;
 }
 
 .cambridge-badge-float {
@@ -331,7 +336,8 @@ footer {
         font-size: 34px;
     }
     .photo-impact-container {
-        height: 340px;
+        width: 270px;
+        height: auto;
     }
     .form-card-box {
         padding: 30px 20px;
