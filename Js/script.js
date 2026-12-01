@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const teacherPhoneNumber = "5582933005496";
 
             // Criação da mensagem estruturada com quebras de linha e negritos (*texto*)
-            const messageText = `Olá, Teacher Laura! Gostaria de agendar uma aula experimental. Aqui estão as minhas informações:\n\n` +
+            const messageText = `Olá, Teacher Laura! Gostaria de iniciar minha jornada com a The Fluency Era. Aqui estão as minhas informações:\n\n` +
                 `• *Nome:* ${name}\n` +
                 `• *Idade:* ${age} anos\n` +
                 `• *Como avalio meu inglês:* ${level}\n` +
@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 `• *Principal Objetivo:* ${objective}\n` +
                 `• *Plano de Interesse:* ${plan}\n` +
                 `• *Dia da Semana:* ${day}\n` +
-            `• *Preferência de Horário:* ${time}`;
+                `• *Preferência de Horário:* ${time}`;
 
             const encodedMessage = encodeURIComponent(messageText);
 
